@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Secrets / credentials
+.env
+kaggle.json
+*.token
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Logs / artifacts
+*.log
+vllm_server.log
+submission.parquet
+
+# Models & data (never commit weights or competition data)
+*.bin
+*.safetensors
+*.pt
+*.h5
+data/
+models/
+wheels/

@@ -1,0 +1,20 @@
+# Inference stack
+vllm
+openai
+openai-harmony
+
+# Model / tokenization
+transformers
+
+# Sandbox (stateful Python execution)
+jupyter_client
+
+# Math libraries available to the model's tool calls
+numpy
+sympy
+mpmath
+
+# Data handling
+pandas
+polars
+pyarrow
